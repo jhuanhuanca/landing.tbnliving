@@ -1,0 +1,8 @@
+{
+  "useSmtp": false,
+  "host": "",
+  "port": 465,
+  "username": "",
+  "password": "",
+  "recipientEmail": ""
+}
